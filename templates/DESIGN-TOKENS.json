@@ -1,0 +1,318 @@
+{
+  "version": 1,
+  "description": "Illustrative starter, not a universal palette. Opaque sRGB values only in this audit format.",
+  "tokens": {
+    "color.canvas": {
+      "type": "color",
+      "value": "{primitive.color.canvas}",
+      "layer": "semantic"
+    },
+    "color.surface": {
+      "type": "color",
+      "value": "{primitive.color.surface}",
+      "layer": "semantic"
+    },
+    "color.elevated": {
+      "type": "color",
+      "value": "{primitive.color.elevated}",
+      "layer": "semantic"
+    },
+    "color.text": {
+      "type": "color",
+      "value": "{primitive.color.text}",
+      "layer": "semantic"
+    },
+    "color.text-secondary": {
+      "type": "color",
+      "value": "{primitive.color.text-secondary}",
+      "layer": "semantic"
+    },
+    "color.text-muted": {
+      "type": "color",
+      "value": "{primitive.color.text-muted}",
+      "layer": "semantic"
+    },
+    "color.border": {
+      "type": "color",
+      "value": "{primitive.color.border}",
+      "layer": "semantic"
+    },
+    "color.accent": {
+      "type": "color",
+      "value": "{primitive.color.accent}",
+      "layer": "semantic"
+    },
+    "color.on-accent": {
+      "type": "color",
+      "value": "{primitive.color.on-accent}",
+      "layer": "semantic"
+    },
+    "color.focus": {
+      "type": "color",
+      "value": "{primitive.color.focus}",
+      "layer": "semantic"
+    },
+    "color.success": {
+      "type": "color",
+      "value": "{primitive.color.success}",
+      "layer": "semantic"
+    },
+    "color.warning": {
+      "type": "color",
+      "value": "{primitive.color.warning}",
+      "layer": "semantic"
+    },
+    "color.error": {
+      "type": "color",
+      "value": "{primitive.color.error}",
+      "layer": "semantic"
+    },
+    "color.information": {
+      "type": "color",
+      "value": "{primitive.color.information}",
+      "layer": "semantic"
+    },
+    "color.disabled": {
+      "type": "color",
+      "value": "{primitive.color.disabled}",
+      "layer": "semantic"
+    },
+    "space.1": {
+      "type": "dimension",
+      "value": "4px",
+      "layer": "semantic"
+    },
+    "space.2": {
+      "type": "dimension",
+      "value": "8px",
+      "layer": "semantic"
+    },
+    "space.3": {
+      "type": "dimension",
+      "value": "12px",
+      "layer": "semantic"
+    },
+    "space.4": {
+      "type": "dimension",
+      "value": "16px",
+      "layer": "semantic"
+    },
+    "space.6": {
+      "type": "dimension",
+      "value": "24px",
+      "layer": "semantic"
+    },
+    "space.8": {
+      "type": "dimension",
+      "value": "32px",
+      "layer": "semantic"
+    },
+    "radius.control": {
+      "type": "dimension",
+      "value": "4px",
+      "layer": "semantic"
+    },
+    "radius.panel": {
+      "type": "dimension",
+      "value": "8px",
+      "layer": "semantic"
+    },
+    "font.body": {
+      "type": "fontFamily",
+      "value": "system-ui, sans-serif",
+      "layer": "semantic"
+    },
+    "font.body-size": {
+      "type": "dimension",
+      "value": "1rem",
+      "layer": "semantic"
+    },
+    "font.line-height": {
+      "type": "number",
+      "value": 1.5,
+      "layer": "semantic"
+    },
+    "motion.feedback": {
+      "type": "duration",
+      "value": "120ms",
+      "layer": "semantic"
+    },
+    "border.width": {
+      "type": "dimension",
+      "value": "1px",
+      "layer": "semantic"
+    },
+    "elevation.panel": {
+      "type": "shadow",
+      "value": "0 2px 8px rgba(0, 0, 0, 0.12)",
+      "layer": "semantic"
+    },
+    "motion.easing": {
+      "type": "string",
+      "value": "ease-out",
+      "layer": "semantic"
+    },
+    "icon.family": {
+      "type": "string",
+      "value": "existing-product-icons",
+      "layer": "semantic"
+    },
+    "button.background": {
+      "type": "color",
+      "value": "{color.accent}",
+      "layer": "component"
+    },
+    "primitive.color.canvas": {
+      "type": "color",
+      "value": "#FFFFFF",
+      "layer": "primitive"
+    },
+    "primitive.color.surface": {
+      "type": "color",
+      "value": "#F1F5F9",
+      "layer": "primitive"
+    },
+    "primitive.color.elevated": {
+      "type": "color",
+      "value": "#FFFFFF",
+      "layer": "primitive"
+    },
+    "primitive.color.text": {
+      "type": "color",
+      "value": "#17202A",
+      "layer": "primitive"
+    },
+    "primitive.color.text-secondary": {
+      "type": "color",
+      "value": "#334155",
+      "layer": "primitive"
+    },
+    "primitive.color.text-muted": {
+      "type": "color",
+      "value": "#475569",
+      "layer": "primitive"
+    },
+    "primitive.color.border": {
+      "type": "color",
+      "value": "#64748B",
+      "layer": "primitive"
+    },
+    "primitive.color.accent": {
+      "type": "color",
+      "value": "#1D4ED8",
+      "layer": "primitive"
+    },
+    "primitive.color.on-accent": {
+      "type": "color",
+      "value": "#FFFFFF",
+      "layer": "primitive"
+    },
+    "primitive.color.focus": {
+      "type": "color",
+      "value": "#1D4ED8",
+      "layer": "primitive"
+    },
+    "primitive.color.success": {
+      "type": "color",
+      "value": "#166534",
+      "layer": "primitive"
+    },
+    "primitive.color.warning": {
+      "type": "color",
+      "value": "#854D0E",
+      "layer": "primitive"
+    },
+    "primitive.color.error": {
+      "type": "color",
+      "value": "#B91C1C",
+      "layer": "primitive"
+    },
+    "primitive.color.information": {
+      "type": "color",
+      "value": "#1E40AF",
+      "layer": "primitive"
+    },
+    "primitive.color.disabled": {
+      "type": "color",
+      "value": "#64748B",
+      "layer": "primitive"
+    },
+    "button.text": {
+      "type": "color",
+      "value": "{color.on-accent}",
+      "layer": "component"
+    },
+    "button.radius": {
+      "type": "dimension",
+      "value": "{radius.control}",
+      "layer": "component"
+    }
+  },
+  "themes": {
+    "light": {},
+    "dark": {
+      "color.canvas": "#111827",
+      "color.surface": "#1F2937",
+      "color.elevated": "#263449",
+      "color.text": "#F9FAFB",
+      "color.text-secondary": "#E2E8F0",
+      "color.text-muted": "#CBD5E1",
+      "color.border": "#94A3B8",
+      "color.accent": "#93C5FD",
+      "color.on-accent": "#111827",
+      "color.focus": "#93C5FD",
+      "color.success": "#86EFAC",
+      "color.warning": "#FDE68A",
+      "color.error": "#FCA5A5",
+      "color.information": "#BFDBFE",
+      "color.disabled": "#94A3B8"
+    }
+  },
+  "contrastPairs": [
+    {
+      "foreground": "color.text",
+      "background": "color.canvas",
+      "category": "normal-text"
+    },
+    {
+      "foreground": "color.text-secondary",
+      "background": "color.surface",
+      "category": "normal-text"
+    },
+    {
+      "foreground": "color.text-muted",
+      "background": "color.canvas",
+      "category": "normal-text"
+    },
+    {
+      "foreground": "color.on-accent",
+      "background": "color.accent",
+      "category": "normal-text"
+    },
+    {
+      "foreground": "color.focus",
+      "background": "color.canvas",
+      "category": "non-text"
+    },
+    {
+      "foreground": "color.error",
+      "background": "color.canvas",
+      "category": "normal-text"
+    },
+    {
+      "foreground": "color.success",
+      "background": "color.canvas",
+      "category": "normal-text"
+    },
+    {
+      "foreground": "color.warning",
+      "background": "color.canvas",
+      "category": "normal-text"
+    },
+    {
+      "foreground": "color.information",
+      "background": "color.canvas",
+      "category": "normal-text"
+    }
+  ]
+}

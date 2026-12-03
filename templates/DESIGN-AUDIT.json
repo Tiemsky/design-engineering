@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "revision": "replace-with-tested-revision",
+  "scope": "Define routes, states and contract version",
+  "substantial": true,
+  "implementer": "implementation-author",
+  "review": {
+    "reviewer": "unassigned",
+    "revision": "replace-with-tested-revision",
+    "decision": "not_run",
+    "evidence": []
+  },
+  "checks": [
+    {
+      "id": "flow",
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "a11y",
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "hierarchy",
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "system",
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "brand",
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "states",
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "responsive",
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "truth",
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "performance",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "findings": []
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "authorized": true,
+  "baseURL": "http://127.0.0.1:3000",
+  "revision": "replace-with-tested-revision",
+  "viewports": [
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "timeoutMs": 15000,
+  "axe": true,
+  "cases": [
+    {
+      "id": "home",
+      "path": "/",
+      "state": "default",
+      "ready": "main",
+      "steps": [],
+      "assertions": [
+        {
+          "kind": "visible",
+          "selector": "main"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "minimumScore": 85,
+  "minimumCoverage": 100,
+  "independentReviewForSubstantial": true,
+  "weights": {
+    "usability": 15,
+    "accessibility": 20,
+    "visual-hierarchy": 10,
+    "design-system": 10,
+    "brand-identity": 5,
+    "interaction-maturity": 15,
+    "responsive-design": 10,
+    "authenticity": 10,
+    "performance": 5
+  },
+  "checks": [
+    {
+      "id": "flow",
+      "dimension": "usability",
+      "required": true,
+      "expectation": "Primary user task completes without critical error"
+    },
+    {
+      "id": "a11y",
+      "dimension": "accessibility",
+      "required": true,
+      "expectation": "Applicable automated and manual accessibility checks pass"
+    },
+    {
+      "id": "hierarchy",
+      "dimension": "visual-hierarchy",
+      "required": true,
+      "expectation": "Primary information and actions are distinguishable in rendered states"
+    },
+    {
+      "id": "system",
+      "dimension": "design-system",
+      "required": true,
+      "expectation": "Components and values follow the project contract or justified exceptions"
+    },
+    {
+      "id": "brand",
+      "dimension": "brand-identity",
+      "required": true,
+      "expectation": "Identity follows documented product direction"
+    },
+    {
+      "id": "states",
+      "dimension": "interaction-maturity",
+      "required": true,
+      "expectation": "Applicable states and recovery paths have evidence"
+    },
+    {
+      "id": "responsive",
+      "dimension": "responsive-design",
+      "required": true,
+      "expectation": "Declared viewport, zoom and content stress checks pass"
+    },
+    {
+      "id": "truth",
+      "dimension": "authenticity",
+      "required": true,
+      "expectation": "Claims/data/prices have provenance or clear sample labels"
+    },
+    {
+      "id": "performance",
+      "dimension": "performance",
+      "required": true,
+      "expectation": "Measured project performance budgets pass in the declared environment"
+    }
+  ]
+}

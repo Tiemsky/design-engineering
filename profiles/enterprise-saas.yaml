@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "domain": "enterprise-saas",
+  "status": "starting-hypothesis",
+  "primary_outcome": "Complete repeated operational tasks efficiently",
+  "journeys": [
+    "Find and edit domain records",
+    "Coordinate role-based workflows"
+  ],
+  "design_priorities": [
+    "Dense, scannable information with progressive detail",
+    "Stable filters, sorting and clear permissions"
+  ],
+  "risks": [
+    "Lost unsaved changes",
+    "Bulk action applied to unintended records"
+  ],
+  "suggested_checks": [
+    "Verify bulk-selection scope",
+    "Restore list context after detail navigation"
+  ],
+  "research_questions": [
+    "Who performs the task, how often, and under what constraints?",
+    "Which conventions, languages and trust obligations apply to this actual product?"
+  ],
+  "constraints": [
+    "Do not infer brand colors or typography from this profile.",
+    "Confirm business rules and legal obligations with authoritative product sources."
+  ],
+  "information_density": "Medium to high; task-configurable density",
+  "color_semantics": "Separate selection, permission and workflow states",
+  "typography_considerations": "Compact readable labels, identifiers and comparable numbers",
+  "component_conventions": "Bulk actions, persistent filters, tables, details, role-aware navigation",
+  "trust_requirements": "Audit trails, role clarity, retention and account controls"
+}

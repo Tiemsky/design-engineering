@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "kind": "heuristic",
+  "rules": [
+    {
+      "id": "H-01",
+      "guidance": "Use 60-30-10 as an initial balance, not a pixel quota.",
+      "exception_examples": [
+        "Data/status-rich surfaces",
+        "Accessible high-contrast needs"
+      ]
+    },
+    {
+      "id": "H-02",
+      "guidance": "Prefer one dominant action per task context; preserve useful secondary actions."
+    },
+    {
+      "id": "H-03",
+      "guidance": "Use content-led grouping and density; cards, bento and flat layouts are contextual choices."
+    },
+    {
+      "id": "H-04",
+      "guidance": "Choose type, color, shape and motion for product meaning; no aesthetic blacklist."
+    },
+    {
+      "id": "H-05",
+      "guidance": "Reuse existing tokens/components unless evidence supports extending them."
+    },
+    {
+      "id": "H-06",
+      "guidance": "Treat cognitive and usability principles as questions to test, not fixed numerical laws."
+    }
+  ]
+}

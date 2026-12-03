@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "domain": "editorial",
+  "status": "starting-hypothesis",
+  "primary_outcome": "Read, navigate and assess source credibility",
+  "journeys": [
+    "Read articles comfortably",
+    "Discover related material"
+  ],
+  "design_priorities": [
+    "Reading rhythm, byline, publication/update dates",
+    "Distinct editorial and promotional content"
+  ],
+  "risks": [
+    "Unclear sourcing",
+    "Intrusive motion or paywall ambiguity"
+  ],
+  "suggested_checks": [
+    "Read at enlarged text sizes",
+    "Navigate headings and references"
+  ],
+  "research_questions": [
+    "Who performs the task, how often, and under what constraints?",
+    "Which conventions, languages and trust obligations apply to this actual product?"
+  ],
+  "constraints": [
+    "Do not infer brand colors or typography from this profile.",
+    "Confirm business rules and legal obligations with authoritative product sources."
+  ],
+  "information_density": "Reading-first; lower chrome density",
+  "color_semantics": "Distinguish links, annotations and sponsored content",
+  "typography_considerations": "Long-form rhythm, robust fallbacks, byline and date hierarchy",
+  "component_conventions": "Article, contents, citations, related reading and subscription controls",
+  "trust_requirements": "Sources, corrections policy, authorship and sponsorship disclosure"
+}

@@ -1,0 +1,236 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "authorized": {
+      "const": true
+    },
+    "baseURL": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "viewports": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]+$"
+          },
+          "width": {
+            "type": "integer",
+            "minimum": 240,
+            "maximum": 7680
+          },
+          "height": {
+            "type": "integer",
+            "minimum": 240,
+            "maximum": 4320
+          }
+        },
+        "required": [
+          "name",
+          "width",
+          "height"
+        ]
+      },
+      "minItems": 1
+    },
+    "themes": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "light",
+          "dark"
+        ]
+      },
+      "minItems": 1
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]+$"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^/(?!/)"
+          },
+          "state": {
+            "enum": [
+              "default",
+              "loading",
+              "empty",
+              "error",
+              "success",
+              "permission",
+              "disabled",
+              "focus",
+              "selected"
+            ]
+          },
+          "ready": {
+            "type": "string",
+            "minLength": 1
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "enum": [
+                    "click",
+                    "fill",
+                    "press",
+                    "focus",
+                    "check",
+                    "select"
+                  ]
+                },
+                "selector": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "value": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "action",
+                "selector"
+              ]
+            },
+            "minItems": 0
+          },
+          "assertions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "visible",
+                    "hidden",
+                    "text",
+                    "disabled",
+                    "enabled",
+                    "focused",
+                    "attribute",
+                    "url"
+                  ]
+                },
+                "selector": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "value": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "kind"
+              ]
+            },
+            "minItems": 1
+          },
+          "skipReason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxNavigationMs": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "expectedResponses": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "status"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "pattern": "^/(?!/)"
+                },
+                "status": {
+                  "type": "integer",
+                  "minimum": 400,
+                  "maximum": 599
+                }
+              }
+            }
+          }
+        },
+        "required": [
+          "id",
+          "path",
+          "state",
+          "steps",
+          "assertions"
+        ]
+      },
+      "minItems": 1
+    },
+    "timeoutMs": {
+      "type": "integer",
+      "minimum": 100,
+      "maximum": 120000
+    },
+    "locale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timezone": {
+      "type": "string",
+      "minLength": 1
+    },
+    "allowedOrigins": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "axe": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "version",
+    "authorized",
+    "baseURL",
+    "revision",
+    "viewports",
+    "themes",
+    "cases",
+    "timeoutMs",
+    "axe"
+  ]
+}

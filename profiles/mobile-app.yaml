@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "domain": "mobile-app",
+  "status": "starting-hypothesis",
+  "primary_outcome": "Complete tasks on small screens under variable conditions",
+  "journeys": [
+    "Operate one-handed where relevant",
+    "Resume after interruptions"
+  ],
+  "design_priorities": [
+    "Platform conventions, dynamic type, safe areas and keyboard avoidance",
+    "Offline/stale states and permission recovery"
+  ],
+  "risks": [
+    "Keyboard covers action",
+    "Lost state after background/resume"
+  ],
+  "suggested_checks": [
+    "Test native AT and dynamic text",
+    "Recover from denied permission and interrupted network"
+  ],
+  "research_questions": [
+    "Who performs the task, how often, and under what constraints?",
+    "Which conventions, languages and trust obligations apply to this actual product?"
+  ],
+  "constraints": [
+    "Do not infer brand colors or typography from this profile.",
+    "Confirm business rules and legal obligations with authoritative product sources."
+  ],
+  "information_density": "Focused small-screen tasks; progressive detail",
+  "color_semantics": "Visible feedback under varying light; platform contrast support",
+  "typography_considerations": "Dynamic text and platform scaling without truncated actions",
+  "component_conventions": "Platform navigation, bottom sheets, keyboard avoidance, offline/retry",
+  "trust_requirements": "Permission purpose, data deletion, platform expectations and authentic claims"
+}

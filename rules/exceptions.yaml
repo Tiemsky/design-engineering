@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "kind": "exception-policy",
+  "required_fields": [
+    "rule_id",
+    "scope",
+    "rationale",
+    "evidence",
+    "user_impact",
+    "owner",
+    "review_date",
+    "compensating_measures"
+  ],
+  "policy": [
+    "Heuristic deviations are allowed when context justifies them.",
+    "Normative criterion exceptions require actual applicability evidence, not aesthetic preference.",
+    "An accepted product risk is not a passing requirement and cannot erase a failed mandatory gate.",
+    "Never waive truthful reporting, fabricate evidence or describe untested behavior as validated.",
+    "Expired or scope-mismatched exceptions must be reassessed."
+  ]
+}

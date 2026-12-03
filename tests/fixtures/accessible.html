@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Invoice review fixture</title>
+<style>body{margin:0;background:#fff;color:#17202a;font:1rem/1.5 system-ui}main{padding:1.5rem;max-width:50rem}label,input{display:block}button,input{font:inherit;padding:.5rem}button{color:#fff;background:#1d4ed8;border:2px solid #1d4ed8;margin-top:1rem}button:focus-visible,input:focus-visible{outline:3px solid #17202a;outline-offset:3px}#result{min-height:1.5rem}</style>
+</head><body><main><h1>Review invoice</h1><p>Sample invoice: USD 120.00. No real transaction.</p><form id="review"><label for="reference">Invoice reference</label><input id="reference" name="reference" required value="SAMPLE-001"><button type="submit">Confirm review</button></form><p role="status" id="result"></p></main>
+<script>document.querySelector('form').addEventListener('submit',e=>{e.preventDefault();document.querySelector('#result').textContent='Sample invoice reviewed.'})</script>
+</body></html>

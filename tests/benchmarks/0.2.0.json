@@ -1,0 +1,117 @@
+{
+  "version": "0.2.0",
+  "date": "2026-12-03",
+  "unitTests": {
+    "passed": 26,
+    "failed": 0,
+    "skipped": 0
+  },
+  "installerTests": {
+    "passed": 4,
+    "failed": 0,
+    "hosts": 5
+  },
+  "browserTests": {
+    "passed": 4,
+    "failed": 0,
+    "matrixCases": 39,
+    "professionalFixtureStatus": "unverified",
+    "poorFixtureStatus": "fail",
+    "darkFixtureStatus": "unverified"
+  },
+  "skillValidation": {
+    "passed": 13
+  },
+  "sourceSignalEvaluation": {
+    "scope": "Deterministic configured-style signal fixture corpus; not design quality or AI authorship detection",
+    "cases": 9,
+    "counts": {
+      "truePositive": 4,
+      "trueNegative": 5,
+      "falsePositive": 0,
+      "falseNegative": 0
+    },
+    "falsePositiveRate": 0,
+    "falseNegativeRate": 0,
+    "reproducible": true,
+    "results": [
+      {
+        "id": "justified-gradient",
+        "expectedSignal": false,
+        "predictedSignal": false,
+        "rules": []
+      },
+      {
+        "id": "content-bento",
+        "expectedSignal": false,
+        "predictedSignal": false,
+        "rules": []
+      },
+      {
+        "id": "rounded-panels",
+        "expectedSignal": false,
+        "predictedSignal": false,
+        "rules": []
+      },
+      {
+        "id": "popular-font",
+        "expectedSignal": false,
+        "predictedSignal": false,
+        "rules": []
+      },
+      {
+        "id": "comment-url",
+        "expectedSignal": false,
+        "predictedSignal": false,
+        "rules": []
+      },
+      {
+        "id": "literal-color",
+        "expectedSignal": true,
+        "predictedSignal": true,
+        "rules": [
+          "SRC-COLOR"
+        ]
+      },
+      {
+        "id": "offscale-spacing",
+        "expectedSignal": true,
+        "predictedSignal": true,
+        "rules": [
+          "SRC-SPACE"
+        ]
+      },
+      {
+        "id": "offscale-type",
+        "expectedSignal": true,
+        "predictedSignal": true,
+        "rules": [
+          "SRC-TYPE-SIZE"
+        ]
+      },
+      {
+        "id": "unconfigured-family",
+        "expectedSignal": true,
+        "predictedSignal": true,
+        "rules": [
+          "SRC-TYPE-FAMILY"
+        ]
+      }
+    ]
+  },
+  "dependencies": {
+    "@axe-core/playwright": "4.11.1",
+    "ajv": "8.20.0",
+    "color-name": "2.0.0",
+    "playwright": "1.58.2",
+    "pngjs": "7.0.0",
+    "postcss": "8.5.34",
+    "postcss-value-parser": "4.2.0"
+  },
+  "independentReview": {
+    "scope": "New source/quality/browser/installer mechanisms and controlled fixture inspection",
+    "identifiedDefects": "Corrected and independently retested; no open blocker/major in the reviewed scope",
+    "limits": "Not exhaustive host, native device or actual product validation"
+  },
+  "artifactRoot": "artifacts/matrix-1796303696515"
+}

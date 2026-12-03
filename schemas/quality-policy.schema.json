@@ -1,0 +1,124 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "minimumScore": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "minimumCoverage": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "independentReviewForSubstantial": {
+      "type": "boolean"
+    },
+    "weights": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "usability": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "accessibility": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "visual-hierarchy": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "design-system": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "brand-identity": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "interaction-maturity": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "responsive-design": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "authenticity": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "performance": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "required": [
+        "usability",
+        "accessibility",
+        "visual-hierarchy",
+        "design-system",
+        "brand-identity",
+        "interaction-maturity",
+        "responsive-design",
+        "authenticity",
+        "performance"
+      ]
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dimension": {
+            "enum": [
+              "usability",
+              "accessibility",
+              "visual-hierarchy",
+              "design-system",
+              "brand-identity",
+              "interaction-maturity",
+              "responsive-design",
+              "authenticity",
+              "performance"
+            ]
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "expectation": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "dimension",
+          "required",
+          "expectation"
+        ]
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "version",
+    "minimumScore",
+    "minimumCoverage",
+    "independentReviewForSubstantial",
+    "weights",
+    "checks"
+  ]
+}

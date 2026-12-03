@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "domain": "marketplace",
+  "status": "starting-hypothesis",
+  "primary_outcome": "Evaluate trust and transact between parties",
+  "journeys": [
+    "Find suitable listings",
+    "Understand seller terms and transaction status"
+  ],
+  "design_priorities": [
+    "Clear party identity, fees and moderation paths",
+    "Authentic reviews with provenance"
+  ],
+  "risks": [
+    "Ambiguous responsibility",
+    "Fake trust signals"
+  ],
+  "suggested_checks": [
+    "Identify seller and buyer obligations",
+    "Handle unavailable listing and dispute entry"
+  ],
+  "research_questions": [
+    "Who performs the task, how often, and under what constraints?",
+    "Which conventions, languages and trust obligations apply to this actual product?"
+  ],
+  "constraints": [
+    "Do not infer brand colors or typography from this profile.",
+    "Confirm business rules and legal obligations with authoritative product sources."
+  ],
+  "information_density": "Medium to high browsing; focused transaction",
+  "color_semantics": "Separate seller reputation, verification and transaction status",
+  "typography_considerations": "Comparable price/units and multilingual listing text",
+  "component_conventions": "Facets, listing detail, seller profile, messaging and dispute entry",
+  "trust_requirements": "Review provenance, party responsibility, fees and dispute process"
+}

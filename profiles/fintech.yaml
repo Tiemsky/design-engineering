@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "domain": "fintech",
+  "status": "starting-hypothesis",
+  "primary_outcome": "Review and authorize monetary actions accurately",
+  "journeys": [
+    "Compare balances and transactions",
+    "Confirm transfer consequences"
+  ],
+  "design_priorities": [
+    "Exact currency, signs, precision and timestamps",
+    "Clear pending, settled, rejected and reversed states"
+  ],
+  "risks": [
+    "Wrong recipient or amount",
+    "Stale balance mistaken for current funds"
+  ],
+  "suggested_checks": [
+    "Reconcile displayed totals with fixtures",
+    "Recover from a declined/duplicated submission"
+  ],
+  "research_questions": [
+    "Who performs the task, how often, and under what constraints?",
+    "Which conventions, languages and trust obligations apply to this actual product?"
+  ],
+  "constraints": [
+    "Do not infer brand colors or typography from this profile.",
+    "Confirm business rules and legal obligations with authoritative product sources."
+  ],
+  "information_density": "High for transaction review; low at authorization",
+  "color_semantics": "Distinguish pending/settled/failed; confirm market gain/loss conventions",
+  "typography_considerations": "Tabular numerals, explicit currency and negative signs",
+  "component_conventions": "Filterable ledger, amount input, recipient review, confirmation receipt",
+  "trust_requirements": "Data provenance/freshness, fees, support and regulated disclosures from approved sources"
+}

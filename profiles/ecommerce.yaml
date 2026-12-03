@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "domain": "ecommerce",
+  "status": "starting-hypothesis",
+  "primary_outcome": "Choose and purchase with transparent costs",
+  "journeys": [
+    "Compare products and availability",
+    "Checkout and manage returns"
+  ],
+  "design_priorities": [
+    "Real variants, stock, delivery and total costs",
+    "Accessible product imagery and checkout"
+  ],
+  "risks": [
+    "Hidden fees",
+    "Misleading availability or obstructed returns"
+  ],
+  "suggested_checks": [
+    "Verify total before commitment",
+    "Recover declined payment without duplicate order"
+  ],
+  "research_questions": [
+    "Who performs the task, how often, and under what constraints?",
+    "Which conventions, languages and trust obligations apply to this actual product?"
+  ],
+  "constraints": [
+    "Do not infer brand colors or typography from this profile.",
+    "Confirm business rules and legal obligations with authoritative product sources."
+  ],
+  "information_density": "Medium catalog; focused checkout",
+  "color_semantics": "Availability, discounts and payment states must be factual",
+  "typography_considerations": "Legible price/units, variant labels and transparent totals",
+  "component_conventions": "Product variants, basket, checkout, delivery, returns",
+  "trust_requirements": "Real stock/prices, fees, seller details, returns and support"
+}

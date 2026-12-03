@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "kind": "mandatory",
+  "note": "JSON is used as a YAML 1.2 subset for dependency-free parsing. Severity is the default; adjust only with documented impact. These are review gates, not automatically executed tests.",
+  "rules": [
+    {
+      "id": "DE-001",
+      "requirement": "Primary flows preserve functional and business contracts.",
+      "default_severity": "blocker",
+      "evidence": "Run representative critical journeys, including authorized failure/retry cases."
+    },
+    {
+      "id": "DE-002",
+      "requirement": "Critical controls are keyboard-operable and correctly named.",
+      "default_severity": "blocker",
+      "evidence": "Manual keyboard checks and semantic inspection on each critical flow."
+    },
+    {
+      "id": "DE-003",
+      "requirement": "Applicable WCAG 2.2 AA contrast requirements pass.",
+      "default_severity": "major",
+      "evidence": "Rendered pairs in supported themes/states, with ratios and applicability."
+    },
+    {
+      "id": "DE-004",
+      "requirement": "Essential content and actions remain available at supported sizes and zoom.",
+      "default_severity": "major",
+      "evidence": "Rendered width/zoom/localization matrix and overflow checks."
+    },
+    {
+      "id": "DE-005",
+      "requirement": "Claims, pricing and data are truthful or clearly labeled examples.",
+      "default_severity": "major",
+      "evidence": "Source verification and inspection of product representations."
+    },
+    {
+      "id": "DE-006",
+      "requirement": "Applicable loading, empty, error, stale and permission states are handled.",
+      "default_severity": "major",
+      "evidence": "State inventory and executed failure/recovery checks."
+    },
+    {
+      "id": "DE-007",
+      "requirement": "Validation claims include executed evidence and disclose gaps.",
+      "default_severity": "major",
+      "evidence": "Commands, revision, environment, artifacts and not_run status."
+    },
+    {
+      "id": "DE-008",
+      "requirement": "Substantial changes receive review independent from implementation.",
+      "default_severity": "major",
+      "evidence": "Reviewer identity and review of the exact revision; otherwise provisional."
+    },
+    {
+      "id": "DE-009",
+      "requirement": "Consequential choices respect consent and user control.",
+      "default_severity": "major",
+      "evidence": "Review cancellation, irreversible actions and consent flows for deception."
+    },
+    {
+      "id": "DE-010",
+      "requirement": "Major system inconsistencies are resolved or explicitly assessed.",
+      "default_severity": "major",
+      "evidence": "Component/token review against established system with impact and scope."
+    },
+    {
+      "id": "DE-011",
+      "requirement": "Interface work follows the project DESIGN.md; consequential direction changes have documented rationale and appropriate existing or newly granted authorization.",
+      "default_severity": "major",
+      "evidence": "Contract version, decision record and scoped authorization."
+    },
+    {
+      "id": "DE-012",
+      "requirement": "Design-only tasks preserve business logic, API contracts, authorization policies and backend behavior.",
+      "default_severity": "blocker",
+      "evidence": "Scoped diff, affected functional checks and independent review."
+    }
+  ]
+}

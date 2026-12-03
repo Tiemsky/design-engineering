@@ -1,0 +1,11 @@
+[
+ {"id":"justified-gradient","css":".brand{background:linear-gradient(var(--brand),var(--support))}","expectedSignal":false,"rationale":"Brand header references approved tokens."},
+ {"id":"content-bento","css":".group{display:grid;grid-template-columns:2fr 1fr;gap:16px}","expectedSignal":false,"rationale":"Independent content groups; spacing matches contract."},
+ {"id":"rounded-panels","css":".panel{border-radius:24px}","expectedSignal":false,"rationale":"Shape language is contextual, not universally banned."},
+ {"id":"popular-font","css":"body{font-family:Inter, sans-serif;font-size:1rem}","expectedSignal":false,"rationale":"Explicitly configured product font and size."},
+ {"id":"comment-url","css":"/* color:red */ .x{background:url(red.png);color:var(--ink)}","expectedSignal":false,"rationale":"Comments and image filenames are not color declarations."},
+ {"id":"literal-color","css":".x{color:#cc00ff}","expectedSignal":true,"rationale":"Unapproved literal outside token file; review signal, not aesthetic verdict."},
+ {"id":"offscale-spacing","css":".x{padding:13px}","expectedSignal":true,"rationale":"Outside declared project scale."},
+ {"id":"offscale-type","css":".x{font-size:19px}","expectedSignal":true,"rationale":"Outside declared project scale."},
+ {"id":"unconfigured-family","css":".x{font-family:Papyrus}","expectedSignal":true,"rationale":"Outside declared families; same rule applies to any unconfigured font."}
+]

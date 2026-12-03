@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rule": {
+      "type": "string",
+      "minLength": 1
+    },
+    "component": {
+      "type": "string",
+      "minLength": 1
+    },
+    "location": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "impact": {
+      "type": "string",
+      "minLength": 1
+    },
+    "confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "severity": {
+      "enum": [
+        "blocker",
+        "major",
+        "minor",
+        "observation"
+      ]
+    },
+    "classification": {
+      "enum": [
+        "defect",
+        "heuristic",
+        "recommendation"
+      ]
+    },
+    "remediation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resolved": {
+      "type": "boolean"
+    },
+    "resolutionEvidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "id",
+    "rule",
+    "component",
+    "location",
+    "evidence",
+    "impact",
+    "confidence",
+    "severity",
+    "classification",
+    "remediation"
+  ]
+}

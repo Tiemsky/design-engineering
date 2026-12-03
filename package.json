@@ -1,0 +1,27 @@
+{
+  "name": "design-engineering-toolkit",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Framework-independent design skills, role contracts and evidence tools",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/unit.test.mjs tests/engineering.test.mjs",
+    "validate": "python3 tools/validate-toolkit.py",
+    "test:browser": "node --test tests/browser.test.mjs tests/matrix.browser.test.mjs",
+    "test:install": "python3 tests/installer.test.py",
+    "test:evaluations": "node tools/evaluate-fixtures.mjs",
+    "test:all": "npm test && npm run test:install && npm run validate && npm run test:evaluations && npm run test:browser"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.11.1",
+    "ajv": "8.20.0",
+    "color-name": "2.0.0",
+    "playwright": "1.58.2",
+    "pngjs": "7.0.0",
+    "postcss": "8.5.34",
+    "postcss-value-parser": "4.2.0"
+  }
+}

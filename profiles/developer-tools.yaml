@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "domain": "developer-tools",
+  "status": "starting-hypothesis",
+  "primary_outcome": "Inspect, diagnose and execute technical tasks with clear consequences",
+  "journeys": [
+    "Find documentation or resources",
+    "Diagnose and recover from errors"
+  ],
+  "design_priorities": [
+    "Readable code/logs, explicit environments and copy actions",
+    "Keyboard efficiency and precise error detail without secret exposure"
+  ],
+  "risks": [
+    "Action applied to wrong environment",
+    "Truncated logs conceal cause"
+  ],
+  "suggested_checks": [
+    "Identify active environment before action",
+    "Verify copied values and error recovery"
+  ],
+  "research_questions": [
+    "Who performs the task, how often, and under what constraints?",
+    "Which conventions, languages and trust obligations apply to this actual product?"
+  ],
+  "constraints": [
+    "Do not infer brand colors or typography from this profile.",
+    "Confirm business rules and legal obligations with authoritative product sources."
+  ],
+  "information_density": "High in diagnostics; progressive complexity",
+  "color_semantics": "Differentiate environment, severity and execution status",
+  "typography_considerations": "Code/identifier legibility; monospace only where useful",
+  "component_conventions": "Command input, logs, diff, docs navigation and environment selector",
+  "trust_requirements": "Secret redaction, execution consequences, version provenance and recovery"
+}
